@@ -16,7 +16,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site ?? "https://example.org
   <div class="topline">MPI / MACHINE PSYCHOLOGY INITIATIVE <span>AN OPEN RESEARCH REFERENCE</span></div>
   <header>
     <a class="brand" href="/"><b>M<span>.</span></b><span>Machine Psychology<br/><strong>Library</strong></span></a>
-    <nav><a class={active === "library" ? "active" : ""} href="/library/">Research archive</a><a class={active === "about" ? "active" : ""} href="/about/">About</a></nav>
+    <nav><a class={active === "library" ? "active" : ""} href="/library/">Research archive</a><a class={active === "about" ? "active" : ""} href="/about/">About</a><a class={active === "standards" ? "active" : ""} href="/editorial-standards/">Editorial standards</a></nav>
   </header>
   <main><slot /></main>
   <footer><div><b>MPI<span>.</span> / Machine Psychology Initiative</b><p>An independent, developing research resource focused on the psychological study of artificial intelligence.</p></div><small>EARLY ACCESS · VERSION 0.1<br/>© 2026 Machine Psychology Initiative</small></footer>
