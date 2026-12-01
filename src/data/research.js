@@ -1,5 +1,8 @@
 export const research = [
   {
+    metadataStatus: "Primary-source bibliographic metadata checked",
+    metadataChecked: "2026-12-01",
+    fullTextReview: "Not yet completed",
     slug: "hagendorff-2023-machine-psychology",
     title: "Machine Psychology",
     authors: "Thilo Hagendorff, Ishita Dasgupta, Marcel Binz, Stephanie C. Y. Chan, Andrew Lampinen, Jane X. Wang, Zeynep Akata, and Eric Schulz",
@@ -13,6 +16,9 @@ export const research = [
     note: "This is the 2023 arXiv preprint. A later, distinct review article by overlapping authors appeared in Science Advances in 2026."
   },
   {
+    metadataStatus: "Primary-source bibliographic metadata checked",
+    metadataChecked: "2026-12-01",
+    fullTextReview: "Not yet completed",
     slug: "han-2026-personality-illusion",
     title: "The Personality Illusion: Revealing Dissociation Between Self-Reports & Behavior in LLMs",
     authors: "Pengrui Han, Rafal Kocielnik, Peiyang Song, Ramit Debnath, Dean Mobbs, Anima Anandkumar, and R. Michael Alvarez",
@@ -29,20 +35,26 @@ export const research = [
     note: "The work first appeared as an arXiv preprint in 2025 and was published in the ICML 2026 proceedings. The proceedings page is the preferred publication link."
   },
   {
+    metadataStatus: "Primary-source bibliographic metadata checked",
+    metadataChecked: "2026-12-01",
+    fullTextReview: "Not yet completed",
     slug: "kocielnik-2026-rethinking-psychometrics",
     title: "Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior",
     authors: "Rafal Kocielnik, Pengrui Han, Peiyang Song, Myrl G. Marmarelis, Ramit Debnath, Dean Mobbs, Anima Anandkumar, and R. Michael Alvarez",
-    year: 2026, type: "Conference paper / preprint", status: "Preprint; NeurIPS 2026 listing to confirm",
-    venue: "NeurIPS 2026 (publication metadata to confirm)",
+    year: 2026, type: "Accepted conference paper", status: "Accepted to NeurIPS 2026; final proceedings metadata pending",
+    venue: "NeurIPS 2026 (accepted; final proceedings metadata pending)",
     identifier: "arXiv:2606.12730",
     url: "https://arxiv.org/abs/2606.12730", pdf: "https://arxiv.org/pdf/2606.12730",
     topics: ["Psychometrics & self-reports", "Behavioral validity", "Measurement"],
     summary: "Investigates when LLM self-reports predict behavior, including the role of context, identity prompting, and behavior-specific intentions.",
     relevance: "Develops the question raised by earlier self-report research: under what conditions do self-reports have behavioral validity, and when do they fail?",
     method: "Empirical evaluation across behavioral tasks and language models, varying conversational context and identity induction.",
-    note: "The arXiv record is dated June 2026. Keep the conference status provisional until the official proceedings record is confirmed."
+    note: "Accepted to NeurIPS 2026. The final proceedings citation and publication metadata should be updated when the official proceedings record becomes available."
   },
   {
+    metadataStatus: "Primary-source bibliographic metadata checked",
+    metadataChecked: "2026-12-01",
+    fullTextReview: "Not yet completed",
     slug: "kocielnik-2026-representational-control",
     title: "Representational Control over Self-Report & Behavior Coherence in LLM Risk-Taking",
     authors: "Rafal Kocielnik, Peiyang Song, Pengrui Han, Myrl G. Marmarelis, Ramit Debnath, Dean Mobbs, and R. Michael Alvarez",
@@ -56,6 +68,9 @@ export const research = [
     note: "Preprint submitted October 2026. Treat findings as preprint-stage unless a peer-reviewed publication is independently confirmed."
   },
   {
+    metadataStatus: "Primary-source bibliographic metadata checked",
+    metadataChecked: "2026-12-01",
+    fullTextReview: "Not yet completed",
     slug: "machine-psychometrics-2026",
     title: "Machine Psychometrics: A Mathematical Psychology of Artificial Intelligence",
     authors: "Alex Bogdan and Adrian de Valois-Franklin",
@@ -69,6 +84,9 @@ export const research = [
     note: "This is a preprint proposing a framework, not a validated instrument. Do not describe its proposed dimensions as empirically validated without further evidence."
   },
   {
+    metadataStatus: "Primary-source bibliographic metadata checked",
+    metadataChecked: "2026-12-01",
+    fullTextReview: "Not yet completed",
     slug: "machine-psychology-language-models-2026",
     title: "Machine psychology for language models",
     authors: "Thilo Hagendorff, Ishita Dasgupta, Marcel Binz, Stephanie Chan, Andrew Lampinen, Jane X. Wang, Zeynep Akata, and Eric Schulz",
