@@ -1,0 +1,14 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { research } from "../../data/research.js";
+---
+<BaseLayout title="Research Archive" active="library" description="Search the Machine Psychology Library research archive.">
+<section class="wrap page-intro"><div class="eyebrow">The collection / 001</div><h1>Research archive</h1><p>A curated starting collection of research relevant to the psychological study of artificial intelligence, with an initial emphasis on large language models. Publication status is shown on every record.</p></section>
+<section class="wrap"><div class="tools"><input class="search" id="q" type="search" placeholder="Search titles, authors, topics, keywords…" aria-label="Search records"/><select class="filter" id="status" aria-label="Filter by status"><option value="">All publication statuses</option><option value="peer">Peer-reviewed</option><option value="pre">Preprints</option></select><span id="count" class="muted">{research.length} records</span></div>
+<div id="records">{research.map((item)=><article class="record" data-search={`${item.title} ${item.authors} ${item.summary} ${item.topics.join(" ")}`.toLowerCase()} data-status={item.status.toLowerCase()}><div class="record-year">{item.year}<br/>{item.identifier}</div><div><h3><a href={`/library/${item.slug}/`}>{item.title}</a></h3><div class="authors">{item.authors}</div><p class="summary">{item.summary}</p><div>{item.topics.map((tag)=><span class="tag">{tag}</span>)}</div></div><div class="record-side"><span class="status">{item.status}</span><a class="text-link" href={`/library/${item.slug}/`}>Open record ↗</a></div></article>)}</div><p id="empty" hidden class="muted">No matching records. Try another search.</p><p class="muted" style="font-size:11px;margin:35px 0 60px">Early access collection. Records are being expanded and reviewed. Inclusion is not an endorsement of every claim made by a source.</p></section>
+<script>
+const q=document.querySelector("#q"),s=document.querySelector("#status"),items=[...document.querySelectorAll(".record")],count=document.querySelector("#count"),empty=document.querySelector("#empty");
+function filter(){let n=0;items.forEach(x=>{const status=x.dataset.status;const sm=!s.value||(s.value==="peer"?status.includes("peer-reviewed"):status.includes("preprint"));const ok=x.dataset.search.includes(q.value.trim().toLowerCase())&&sm;x.hidden=!ok;if(ok)n++});count.textContent=n+" / "+items.length+" records";empty.hidden=!!n}
+q.addEventListener("input",filter);s.addEventListener("change",filter);
+</script>
+</BaseLayout>
