@@ -1,0 +1,11 @@
+{
+  // Static Astro site served from the Workers assets directory.
+  // Preview builds run `npx wrangler preview`, which requires this file
+  // and an explicit (possibly empty) previews block.
+  "name": "machine-psychology-library",
+  "compatibility_date": "2026-12-30",
+  "assets": {
+    "directory": "./dist"
+  },
+  "previews": {}
+}
