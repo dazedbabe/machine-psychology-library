@@ -2,7 +2,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2026-12-01",
-    fullTextReview: "Not yet completed",
+    fullTextReview: "AI-assisted full-text review completed 2026-12-30; approved by founder 2026-12-31",
     slug: "hagendorff-2023-machine-psychology",
     title: "Machine Psychology",
     authors: "Thilo Hagendorff, Ishita Dasgupta, Marcel Binz, Stephanie C. Y. Chan, Andrew Lampinen, Jane X. Wang, Zeynep Akata, and Eric Schulz",
@@ -18,7 +18,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2026-12-01",
-    fullTextReview: "Not yet completed",
+    fullTextReview: "AI-assisted full-text review completed 2026-12-30; approved by founder 2026-12-31",
     slug: "han-2026-personality-illusion",
     title: "The Personality Illusion: Revealing Dissociation Between Self-Reports & Behavior in LLMs",
     authors: "Pengrui Han, Rafal Kocielnik, Peiyang Song, Ramit Debnath, Dean Mobbs, Anima Anandkumar, and R. Michael Alvarez",
@@ -29,7 +29,7 @@ export const research = [
     publisher: "https://proceedings.mlr.press/v306/han26n.html",
     pdf: "https://arxiv.org/pdf/2509.03730",
     topics: ["Psychometrics & self-reports", "Personality", "Behavioral validity"],
-    summary: "Examines whether LLM self-reported personality traits predict behavior. The work reports dissociations between questionnaire-style self-reports and behavioral measures.",
+    summary: "Examines whether LLM self-reported personality traits predict behavior. The work reports dissociations between questionnaire-style self-reports and behavioral measures. A later 2026 study by overlapping authors, Kocielnik et al., \"Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior\" (accepted poster, NeurIPS 2026; arXiv:2606.12730, https://arxiv.org/abs/2606.12730), found that the dissociation is selective. Within the same conversation, self-reports about specific behaviors, based on the Theory of Planned Behavior, predicted behavior on several tasks, whereas broad Big Five traits did not. Across separate conversations, coherence persisted for some tasks but collapsed for sycophancy.",
     relevance: "A direct contribution to machine psychometrics and construct validity, testing whether psychological self-report measures retain predictive meaning when applied to LLMs.",
     method: "Empirical evaluation of personality-related self-reports, behavioral tasks, training stages, and persona interventions.",
     note: "The work first appeared as an arXiv preprint in 2025 and was published in the ICML 2026 proceedings. The proceedings page is the preferred publication link."
@@ -37,24 +37,25 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2026-12-01",
-    fullTextReview: "Not yet completed",
+    fullTextReview: "AI-assisted full-text review completed 2026-12-30; approved by founder 2026-12-31",
     slug: "kocielnik-2026-rethinking-psychometrics",
     title: "Rethinking Psychometric Evaluation of LLMs: When and Why Self-Reports Predict Behavior",
     authors: "Rafal Kocielnik, Pengrui Han, Peiyang Song, Myrl G. Marmarelis, Ramit Debnath, Dean Mobbs, Anima Anandkumar, and R. Michael Alvarez",
-    year: 2026, type: "Accepted conference paper", status: "Accepted to NeurIPS 2026; final proceedings metadata pending",
-    venue: "NeurIPS 2026 (accepted; final proceedings metadata pending)",
+    year: 2026, type: "Accepted conference paper", status: "Accepted to NeurIPS 2026 (main conference poster); final proceedings metadata pending",
+    venue: "NeurIPS 2026 main conference (accepted poster; final proceedings metadata pending)",
     identifier: "arXiv:2606.12730",
-    url: "https://arxiv.org/abs/2606.12730", pdf: "https://arxiv.org/pdf/2606.12730",
+    url: "https://arxiv.org/abs/2606.12730", publisher: "https://neurips.cc/virtual/2026/poster/150039",
+    pdf: "https://arxiv.org/pdf/2606.12730",
     topics: ["Psychometrics & self-reports", "Behavioral validity", "Measurement"],
     summary: "Investigates when LLM self-reports predict behavior, including the role of context, identity prompting, and behavior-specific intentions.",
     relevance: "Develops the question raised by earlier self-report research: under what conditions do self-reports have behavioral validity, and when do they fail?",
     method: "Empirical evaluation across behavioral tasks and language models, varying conversational context and identity induction.",
-    note: "Accepted to NeurIPS 2026. The final proceedings citation and publication metadata should be updated when the official proceedings record becomes available."
+    note: "Accepted as a poster to the NeurIPS 2026 main conference (https://neurips.cc/virtual/2026/poster/150039; OpenReview: https://openreview.net/forum?id=lEX44N0oQW). The arXiv comment separately records acceptance as an oral at the ICML 2026 Workshop on Combining Theory and Benchmarks (CTB); that earlier workshop presentation is compatible with the NeurIPS acceptance. Update the citation when the official NeurIPS proceedings record becomes available."
   },
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2026-12-01",
-    fullTextReview: "Not yet completed",
+    fullTextReview: "AI-assisted full-text review completed 2026-12-30; approved by founder 2026-12-31",
     slug: "kocielnik-2026-representational-control",
     title: "Representational Control over Self-Report & Behavior Coherence in LLM Risk-Taking",
     authors: "Rafal Kocielnik, Peiyang Song, Pengrui Han, Myrl G. Marmarelis, Ramit Debnath, Dean Mobbs, and R. Michael Alvarez",
@@ -70,7 +71,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2026-12-01",
-    fullTextReview: "Not yet completed",
+    fullTextReview: "AI-assisted full-text review completed 2026-12-30; approved by founder 2026-12-31",
     slug: "machine-psychometrics-2026",
     title: "Machine Psychometrics: A Mathematical Psychology of Artificial Intelligence",
     authors: "Alex Bogdan and Adrian de Valois-Franklin",
@@ -86,7 +87,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2026-12-01",
-    fullTextReview: "Not yet completed",
+    fullTextReview: "AI-assisted full-text review completed 2026-12-30; approved by founder 2026-12-31",
     slug: "machine-psychology-language-models-2026",
     title: "Machine psychology for language models",
     authors: "Thilo Hagendorff, Ishita Dasgupta, Marcel Binz, Stephanie Chan, Andrew Lampinen, Jane X. Wang, Zeynep Akata, and Eric Schulz",
@@ -99,7 +100,7 @@ export const research = [
     summary: "Reviews how psychology-inspired experiments can be used to study LLM behavior, covering theoretical perspectives, experimental paradigms, computational analysis, methodological caveats, and future directions.",
     relevance: "A review article explicitly describing machine psychology for LLMs and distinguishing behavioral explanation from benchmark scoring and mechanistic interpretability.",
     method: "Review and synthesis of existing research, theoretical perspectives, experimental paradigms, and methodological recommendations.",
-    note: "The PMC record identifies this as a Science Advances article published October 30, 2026. Confirm the final issue metadata against the publisher record during editorial review."
+    note: "Published electronically by Science Advances on October 28, 2026, the date shown on the publisher's article page (https://www.science.org/doi/10.1126/sciadv.aec1912). PMC records October 30, 2026 as the collection date, and Crossref records October 30, 2026 as the print publication date."
   }
 ];
 
