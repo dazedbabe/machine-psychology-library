@@ -105,7 +105,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2026-12-31",
-    fullTextReview: "AI-assisted full-text review prepared 2026-12-31; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2026-12-31; approved by founder 2027-01-01",
     slug: "atkinson-2026-identifying-introspection",
     title: "Identifying Introspection From the Inside",
     authors: "David I. Atkinson, Dillon Plunkett, and David Bau",
@@ -123,7 +123,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2026-12-31",
-    fullTextReview: "AI-assisted full-text review prepared 2026-12-31; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2026-12-31; approved by founder 2027-01-01",
     slug: "lehr-2025-kernels-of-selfhood",
     title: "Kernels of selfhood: GPT-4o shows humanlike patterns of cognitive dissonance moderated by free choice",
     authors: "Steven A. Lehr, Ketan S. Saichandran, Eddie Harmon-Jones, Nykko Vitali, and Mahzarin R. Banaji",
@@ -141,7 +141,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2026-12-31",
-    fullTextReview: "AI-assisted full-text review prepared 2026-12-31; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2026-12-31; approved by founder 2027-01-01",
     slug: "ye-2025-rational-decision-making-agent",
     title: "Rational Decision-Making Agent with Learning Internal Utility Judgment",
     authors: "Yining Ye, Xin Cong, Shizuo Tian, Yujia Qin, Chong Liu, Yankai Lin, Zhiyuan Liu, and Maosong Sun",
