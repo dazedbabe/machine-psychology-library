@@ -160,7 +160,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "rahwan-2019-machine-behaviour",
     title: "Machine behaviour",
     authors: "Iyad Rahwan, Manuel Cebrian, Nick Obradovich, Josh Bongard, Jean-François Bonnefon, Cynthia Breazeal, Jacob W. Crandall, Nicholas A. Christakis, Iain D. Couzin, Matthew O. Jackson, Nicholas R. Jennings, Ece Kamar, Isabel M. Kloumann, Hugo Larochelle, David Lazer, Richard McElreath, Alan Mislove, David C. Parkes, Alex ‘Sandy’ Pentland, Margaret E. Roberts, Azim Shariff, Joshua B. Tenenbaum, and Michael Wellman",
@@ -176,7 +176,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "binz-schulz-2023-gpt3",
     title: "Using cognitive psychology to understand GPT-3",
     authors: "Marcel Binz and Eric Schulz",
@@ -192,7 +192,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "sharma-2023-sycophancy",
     title: "Towards Understanding Sycophancy in Language Models",
     authors: "Mrinank Sharma, Meg Tong, Tomasz Korbak, David Duvenaud, Amanda Askell, Samuel R. Bowman, Newton Cheng, Esin Durmus, Zac Hatfield-Dodds, Scott R. Johnston, Shauna Kravec, Timothy Maxwell, Sam McCandlish, Kamal Ndousse, Oliver Rausch, Nicholas Schiefer, Da Yan, Miranda Zhang, and Ethan Perez",
@@ -209,7 +209,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "binder-2024-looking-inward",
     title: "Looking Inward: Language Models Can Learn About Themselves by Introspection",
     authors: "Felix J Binder, James Chua, Tomek Korbak, Henry Sleight, John Hughes, Robert Long, Ethan Perez, Miles Turpin, and Owain Evans",
@@ -226,7 +226,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "betley-2025-tell-me-about-yourself",
     title: "Tell me about yourself: LLMs are aware of their learned behaviors",
     authors: "Jan Betley, Xuchan Bao, Martín Soto, Anna Sztyber-Betley, James Chua, and Owain Evans",
@@ -243,7 +243,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "turpin-2023-unfaithful-cot",
     title: "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
     authors: "Miles Turpin, Julian Michael, Ethan Perez, and Samuel R. Bowman",
@@ -260,7 +260,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "kadavath-2022-know-what-they-know",
     title: "Language Models (Mostly) Know What They Know",
     authors: "Saurav Kadavath, Tom Conerly, Amanda Askell, Tom Henighan, Dawn Drain, Ethan Perez, Nicholas Schiefer, Zac Hatfield-Dodds, Nova DasSarma, Eli Tran-Johnson, Scott Johnston, Sheer El-Showk, Andy Jones, Nelson Elhage, Tristan Hume, Anna Chen, Yuntao Bai, Sam Bowman, Stanislav Fort, Deep Ganguli, Danny Hernandez, Josh Jacobson, Jackson Kernion, Shauna Kravec, Liane Lovitt, Kamal Ndousse, Catherine Olsson, Sam Ringer, Dario Amodei, Tom Brown, Jack Clark, Nicholas Joseph, Ben Mann, Sam McCandlish, Chris Olah, and Jared Kaplan",
@@ -277,7 +277,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "serapio-garcia-2023-personality",
     title: "A psychometric framework for evaluating and shaping personality traits in large language models",
     authors: "Gregory Serapio-García, Mustafa Safdari, Clément Crepy, Luning Sun, Stephen Fitz, Peter Romero, Marwa Abdulhai, Aleksandra Faust, and Maja Matarić",
@@ -293,7 +293,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "kosinski-2023-theory-of-mind",
     title: "Evaluating large language models in theory of mind tasks",
     authors: "Michal Kosinski",
@@ -309,7 +309,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "ullman-2023-tom-alterations",
     title: "Large Language Models Fail on Trivial Alterations to Theory-of-Mind Tasks",
     authors: "Tomer D. Ullman",
@@ -326,7 +326,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "shapira-2023-clever-hans",
     title: "Clever Hans or Neural Theory of Mind? Stress Testing Social Reasoning in Large Language Models",
     authors: "Natalie Shapira, Mosh Levy, Seyed Hossein Alavi, Xuhui Zhou, Yejin Choi, Yoav Goldberg, Maarten Sap, and Vered Shwartz",
@@ -343,7 +343,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "wei-2022-emergent-abilities",
     title: "Emergent Abilities of Large Language Models",
     authors: "Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Barret Zoph, Sebastian Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metzler, Ed H. Chi, Tatsunori Hashimoto, Oriol Vinyals, Percy Liang, Jeff Dean, and William Fedus",
@@ -360,7 +360,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "schaeffer-2023-mirage",
     title: "Are Emergent Abilities of Large Language Models a Mirage?",
     authors: "Rylan Schaeffer, Brando Miranda, and Sanmi Koyejo",
@@ -377,7 +377,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "shanahan-2023-role-play",
     title: "Role play with large language models",
     authors: "Murray Shanahan, Kyle McDonell, and Laria Reynolds",
@@ -394,7 +394,7 @@ export const research = [
   {
     metadataStatus: "Primary-source bibliographic metadata checked",
     metadataChecked: "2027-01-01",
-    fullTextReview: "AI-assisted full-text review prepared 2027-01-01; pending founder approval",
+    fullTextReview: "AI-assisted full-text review completed 2027-01-01; approved by founder 2027-01-01",
     slug: "park-2023-generative-agents",
     title: "Generative Agents: Interactive Simulacra of Human Behavior",
     authors: "Joon Sung Park, Joseph C. O'Brien, Carrie Jun Cai, Meredith Ringel Morris, Percy Liang, and Michael S. Bernstein",
